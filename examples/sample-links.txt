@@ -1,0 +1,10 @@
+# Fictional demo nodes only (*.example.com, placeholder credentials).
+# Nothing here connects to anything. Replace with YOUR OWN nodes locally,
+# and never commit a real subscription — see ../.gitignore
+vless://11111111-2222-3333-4444-555555555555@hk1.example.com:443?encryption=none&security=reality&type=tcp&flow=xtls-rprx-vision&sni=hk1.example.com&pbk=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&sid=abcd1234&fp=chrome#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2001
+trojan://demo-password-hk@hk2.example.com:443?security=tls&type=tcp&sni=hk2.example.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2002
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hr/Cfh7UgVG9reW8gSmFwYW4gMDEiLCAiYWRkIjogImpwMS5leGFtcGxlLmNvbSIsICJwb3J0IjogIjQ0MyIsICJpZCI6ICIxMTExMTExMS0yMjIyLTMzMzMtNDQ0NC01NTU1NTU1NTU1NTUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogImpwMS5leGFtcGxlLmNvbSIsICJwYXRoIjogIi93cy1kZW1vIiwgInRscyI6ICJ0bHMiLCAic25pIjogImpwMS5leGFtcGxlLmNvbSJ9
+ss://YWVzLTI1Ni1nY206ZGVtby1wYXNzd29yZC1zZw@sg1.example.com:8388#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2001
+hysteria2://demo-password-us@us1.example.com:443?obfs=salamander&obfs-password=demo-obfs&sni=us1.example.com#%F0%9F%87%BA%F0%9F%87%B8%20Los%20Angeles%20US%2001
+tuic://11111111-2222-3333-4444-555555555555:demo-password-de@de1.example.com:443?congestion_control=bbr&udp_relay_mode=native&sni=de1.example.com#%F0%9F%87%A9%F0%9F%87%AA%20Frankfurt%20Germany%2001
+vless://11111111-2222-3333-4444-555555555555@tw1.example.com:8443?encryption=none&security=tls&type=ws&sni=tw1.example.com&host=tw1.example.com&path=%2Fvless-demo#%F0%9F%87%B9%F0%9F%87%BC%20Taipei%20Taiwan%2001

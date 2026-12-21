@@ -1,0 +1,38 @@
+# ---- NEVER commit real nodes / subscriptions / credentials ----
+# Share links and subscriptions embed passwords and UUIDs.
+# Anyone holding the file holds the node. Keep yours local.
+*.subscription
+*.subscription.*
+*subscription*.txt
+!examples/sample-subscription.txt
+my-*.txt
+my-*.yaml
+my-*.yml
+my-*.json
+private/
+secrets/
+*.local.yaml
+*.local.yml
+*.local.json
+clean.yaml
+health.md
+health.json
+health.csv
+.env
+*.key
+*.pem
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# ---- Editors / OS ----
+.DS_Store
+.idea/
+.vscode/
+*.swp

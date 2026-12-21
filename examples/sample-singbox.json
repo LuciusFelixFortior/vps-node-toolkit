@@ -1,0 +1,152 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇭🇰 Hong Kong 01",
+      "server": "hk1.example.com",
+      "server_port": 443,
+      "uuid": "11111111-2222-3333-4444-555555555555",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk1.example.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "short_id": "abcd1234"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇭🇰 Hong Kong 02",
+      "server": "hk2.example.com",
+      "server_port": 443,
+      "password": "demo-password-hk",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk2.example.com"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 Tokyo Japan 01",
+      "server": "jp1.example.com",
+      "server_port": 443,
+      "uuid": "11111111-2222-3333-4444-555555555555",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "jp1.example.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws-demo",
+        "headers": {
+          "Host": "jp1.example.com"
+        }
+      }
+    },
+    {
+      "type": "ss",
+      "tag": "🇸🇬 Singapore 01",
+      "server": "sg1.example.com",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "demo-password-sg"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇺🇸 Los Angeles US 01",
+      "server": "us1.example.com",
+      "server_port": 443,
+      "password": "demo-password-us",
+      "obfs": {
+        "type": "salamander",
+        "password": "demo-obfs"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "us1.example.com"
+      }
+    },
+    {
+      "type": "tuic",
+      "tag": "🇩🇪 Frankfurt Germany 01",
+      "server": "de1.example.com",
+      "server_port": 443,
+      "uuid": "11111111-2222-3333-4444-555555555555",
+      "password": "demo-password-de",
+      "congestion_control": "bbr",
+      "udp_relay_mode": "native",
+      "tls": {
+        "enabled": true,
+        "server_name": "de1.example.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 Taipei Taiwan 01",
+      "server": "tw1.example.com",
+      "server_port": 8443,
+      "uuid": "11111111-2222-3333-4444-555555555555",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw1.example.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless-demo",
+        "headers": {
+          "Host": "tw1.example.com"
+        }
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "🇭🇰 Hong Kong 01",
+        "🇭🇰 Hong Kong 02",
+        "🇯🇵 Tokyo Japan 01",
+        "🇸🇬 Singapore 01",
+        "🇺🇸 Los Angeles US 01",
+        "🇩🇪 Frankfurt Germany 01",
+        "🇹🇼 Taipei Taiwan 01",
+        "direct"
+      ],
+      "default": "🇭🇰 Hong Kong 01"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇭🇰 Hong Kong 01",
+        "🇭🇰 Hong Kong 02",
+        "🇯🇵 Tokyo Japan 01",
+        "🇸🇬 Singapore 01",
+        "🇺🇸 Los Angeles US 01",
+        "🇩🇪 Frankfurt Germany 01",
+        "🇹🇼 Taipei Taiwan 01"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "3m",
+      "tolerance": 50
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "final": "proxy"
+  }
+}
